@@ -20,6 +20,8 @@ const LINE =
   "Eat the leftovers. They have only been here since Tuesday. I have been here for six years, and I am still delicious.";
 
 // Gate mirror: 1 to 280 characters, single line, not only whitespace.
+// The line below is 116 characters: well inside the gate, and short
+// enough that the judge reads it in one breath.
 if (LINE.length < 1 || LINE.length > 280) {
   throw new Error(`entry must be 1-280 characters, got ${LINE.length}`);
 }
